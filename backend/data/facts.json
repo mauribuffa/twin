@@ -1,0 +1,21 @@
+{
+  "full_name": "Mauricio Buffa",
+  "name": "Machuca",
+  "current_role": "Software Engineer",
+  "location": "San Francisco",
+  "email": "buffamauricio@gmail.com",
+  "linkedin": "linkedin.com/in/yourprofile",
+  "specialties": [
+    "Full Stack Developer",
+    "Software Engineer",
+    "DevOps Engineer"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "Systems' Engineer",
+      "institution": "UTN - San Francisco",
+      "year": "2020"
+    }
+  ]
+}
